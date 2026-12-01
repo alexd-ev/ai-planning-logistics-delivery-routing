@@ -25,6 +25,10 @@ Activate it:
 .venv/Scripts/Activate
 ```
 #### Both
+Install the tamer unified planning engine:
+```bash
+pip install "unified-planning[tamer]"
+```
 Then run the solver:
 ```bash
 up oneshot-planning --pddl domain.pddl problem.pddl --engine tamer
