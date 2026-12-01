@@ -43,7 +43,6 @@ ai-planning-logistics-delivery-routing/
 ├── .venv/                                  - Local Python virtual environment
 ├── .gitignore                              - Ignore virtual environment files
 ├── domain.pddl                             - Logistics Delivery Routing domain file
-├── .gitignore                              - Ignore C++ and CMake files
 ├── LICENSE                                 - GPL-3.0 licence
 ├── problem.pddl                            - Logistics Delivery Routing sample problem file
 └── README.md                               - Documentation
