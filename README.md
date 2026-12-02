@@ -42,10 +42,10 @@ up oneshot-planning --pddl domain.pddl problem.pddl --engine tamer
 ai-planning-logistics-delivery-routing/
 ├── .venv/                                  - Local Python virtual environment
 ├── .gitignore                              - Ignore virtual environment files
-├── domain.pddl                             - Logistics Delivery Routing domain file
 ├── LICENSE                                 - GPL-3.0 licence
+├── README.md                               - Documentation
 ├── problem.pddl                            - Logistics Delivery Routing sample problem file
-└── README.md                               - Documentation
+└── domain.pddl                             - Logistics Delivery Routing domain file
 ```
 
 # Author
