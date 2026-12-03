@@ -7,7 +7,7 @@ The easiest way to solve this plan is in the online [PDDL Editor](https://editor
 
 A local planner can also be used, the easiest way to obtain one is through the `unified-planning` Python package. OPTIC is not available as a planning engine, however a similar engine Tamer is available which uses weighted A* search and stops immediately once the goal is reached, meaning it might take a slightly longer detour or make an extra refuel stop if that path happens to be explored first. However, Tamer configured with `heuristic="hff"` (fast-forward heuristic) makes the search guidance similar to OPTIC.
 
-Ensure [Python3.10 - Python3.13](https://www.python.org/about/) is installed, then can create a virtual environment and activate, then run via IDE or create a virtual environment to by running this command a terminal, replacing the python version number with the one installed:
+Ensure [Python3.10 - Python3.13](https://www.python.org/about/) is installed, then can create a virtual environment and activate, then run via IDE or create a virtual environment by running this command a terminal, replacing the python version number with the one installed:
 #### macOS/Linux/WSL
 ```bash
 python3.13 -m venv .venv
