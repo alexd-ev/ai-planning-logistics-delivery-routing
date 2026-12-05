@@ -45,7 +45,8 @@ ai-planning-logistics-delivery-routing/
 ├── LICENSE                                 - GPL-3.0 licence
 ├── README.md                               - Documentation
 ├── problem.pddl                            - Logistics Delivery Routing sample problem file
-└── domain.pddl                             - Logistics Delivery Routing domain file
+├── domain.pddl                             - Logistics Delivery Routing domain file
+└── requirements.txt                        - Python pip required project packages
 ```
 
 # Author
